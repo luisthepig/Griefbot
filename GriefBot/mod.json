@@ -1,0 +1,11 @@
+{
+	"geode": "5.0.0",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "perso.griefbot",
+	"name": "GriefBot",
+	"version": "v1.0.0",
+	"developer": "Perso",
+	"description": "Bot qui enregistre et rejoue les clics d'un niveau"
+}
